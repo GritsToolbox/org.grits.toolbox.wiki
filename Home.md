@@ -2,5 +2,5 @@ This web page contains information about the GRITS Toolbox source code, how to a
 
 ## Information for GRITS Toolbox developers
 * [Java and Eclipse setup](Java_and_Eclipse_setup)
-* [Source code development](Source_code_development)
+* [Source code development](Source-code-development)
 * [Build a new version](Building_GRITS_Toolbox)
