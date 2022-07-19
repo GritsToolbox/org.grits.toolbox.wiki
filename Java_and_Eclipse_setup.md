@@ -12,7 +12,7 @@ Please ensure that you have the Java development kit (JDK) installed and not jus
 It is recommended to install and use Eclipse 2022-06 (4.24). Newer versions might work as well but can cause errors due to updated features. You can download the IDE from the [Eclipse webpage](https://www.eclipse.org/downloads/packages/release/2022-06/r). Please ensure to download the **Eclipse IDE for RCP and RAP Developers** version. For Windows and Linux no installation is needed. Simply decompress the downloaded archive and start the application.
 
 ### Eclipse configuration
-After starting Eclipse its necessary to [install additional dependencies](Eclipse software installer) required by GRITS Toolbox. Install the following plugins/features from their corresponding update sites:
+After starting Eclipse its necessary to [install additional dependencies](Eclipse_software_installer) required by GRITS Toolbox. Install the following plugins/features from their corresponding update sites:
 * [​http://download.eclipse.org/nebula/releases/1.3.0](http://download.eclipse.org/nebula/releases/1.3.0)
   * Nebula CDateTime Widget
   * Nebula Visulatization Widget
