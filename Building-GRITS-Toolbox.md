@@ -1,3 +1,28 @@
 ## Windows
 
 ## MacOS
+
+## Multi-Platform Build
+
+GRITS Toolbox is a multi-platform software that can be run on most operating systems. However to incorporate the platform specific libraries it is necessary to create a own product for each platform. The Multi-platform build allows to do this from a single computer and is the recommended way to generate platform specific builds. To enable this module you need to open your workspace and:
+
+* Open Window/Preferences. (MacOS: Eclipse->Preferences)
+* Find Target Platform (under Plug-in Development -> Target Platform)
+* Select your (active) target platform
+* Click Edit
+* Click Add
+* Select Software Site
+* Click Next
+* Add a new software site in Work with
+​ [​http://download.eclipse.org/eclipse/updates/4.24](http://download.eclipse.org/eclipse/updates/4.24) (replace 4.24 with your current Eclipse version)
+  *  Check Eclipse RCP Target Components
+  *  Check Equinox Target Components
+  *  Uncheck Include required software
+  *  Check Include all environments
+  *  Press Finish
+* Press Finish
+* Press Apply and Close
+
+Open your product file and select the Export option. You will see that the "Export for multiple platforms" checkbox is available. For first time use you have to press Next and select windows, linux and mac operating systems before export. If you are using a custom product file, you may have to click on "add required plugins" after the above settings are completed to make sure all operation system specific swt fragments are included in dependencies.
+
+**Please note:** In difference to the installation of the plugins (see above) this configuration is stored in the preferences of your Eclipse workspace. If you create a new workspace you will have to make this changes again.
