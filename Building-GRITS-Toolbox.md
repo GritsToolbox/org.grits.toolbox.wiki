@@ -6,15 +6,29 @@
 
 In order to generate a release of GRITS with a bundled JRE so that the users do not have to install certain java version on their computer, we need to use GRITS.jre.product file in "org.grits.toolbox" plugin.
 
-Java versions after JDK 8 do not come with a JRE. But it is possible to create own JRE using the following command:
+Java versions after JDK 8 do not come with a JRE. But it is possible to create own JRE using the following:
 
 * Go to the jdk folder where you would like to generate a JRE version. 
 
 `cd /Library/Java/JavaVirtualMachines/jdk-17.0.2.jdk/Contents/`
 
+* Execute the following command to generate a "jre" folder in the current directory
+
 `Home/bin/jlink --add-modules ALL-MODULE-PATH --output jre  --strip-debug --no-man-pages --no-header-files --compress=2`
 
 We then need to copy the generated jre folder under the MacOS folder in the generated grits product.
+
+```
+macosx.cocoa.x86_64
+|
++--- eclipse
++--- info.plist
++--- MacOS
+     |
+     +---jre
+     +---GRITS
++--- Resources
+```
 
 ## Multi-Platform Build
 
