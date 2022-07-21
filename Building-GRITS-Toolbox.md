@@ -2,6 +2,20 @@
 
 ## MacOS
 
+### Bundle JRE
+
+In order to generate a release of GRITS with a bundled JRE so that the users do not have to install certain java version on their computer, we need to use GRITS.jre.product file in "org.grits.toolbox" plugin.
+
+Java versions after JDK 8 do not come with a JRE. But it is possible to create own JRE using the following command:
+
+* Go to the jdk folder where you would like to generate a JRE version. 
+
+`cd /Library/Java/JavaVirtualMachines/jdk-17.0.2.jdk/Contents/`
+
+`Home/bin/jlink --add-modules ALL-MODULE-PATH --output jre  --strip-debug --no-man-pages --no-header-files --compress=2`
+
+We then need to copy the generated jre folder under the MacOS folder in the generated grits product.
+
 ## Multi-Platform Build
 
 GRITS Toolbox is a multi-platform software that can be run on most operating systems. However to incorporate the platform specific libraries it is necessary to create a own product for each platform. The Multi-platform build allows to do this from a single computer and is the recommended way to generate platform specific builds. To enable this module you need to open your workspace and:
