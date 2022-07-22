@@ -25,9 +25,9 @@ Open your product file and select the Export option. You will see that the "Expo
 
 ## Windows Bundle JRE
 
-Windows built using the product file on a Windows machine results in an error with Eclipse 2022-6 and JDK 17. Therefore we need to use use a MacOS computer and use multi-platform build to generate a windows version for GRITS. 
+Windows built using the product file on a Windows machine results in an error with Eclipse 2022-6 and JDK 17. Therefore we need to use  use multi-platform build on a MacOS computer to generate a Windows version for GRITS. 
 
-In order to generate a windows version with a bundled jre, since Java versions after JDK 8 do not come with a JRE, follow these steps:
+In order to generate a Windows version with a bundled JRE, since Java versions after JDK 8 do not come with a JRE, follow these steps:
 
 * Go to the jdk folder where you would like to generate a JRE version. 
 
