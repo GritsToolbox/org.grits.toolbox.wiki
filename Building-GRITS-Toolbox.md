@@ -21,7 +21,7 @@ GRITS Toolbox is a multi-platform software that can be run on most operating sys
 
 Open your product file and select the Export option. You will see that the "Export for multiple platforms" checkbox is available. For first time use you have to press Next and select windows, linux and mac operating systems before export. If you are using a custom product file, you may have to click on "add required plugins" after the above settings are completed to make sure all operation system specific swt fragments are included in dependencies.
 
-**Please note:** In difference to the installation of the plugins (see above) this configuration is stored in the preferences of your Eclipse workspace. If you create a new workspace you will have to make this changes again.
+**Please note:** In difference to the installation of the plugins, this configuration is stored in the preferences of your Eclipse workspace. If you create a new workspace you will have to make this changes again.
 
 ## Windows Bundle JRE
 
