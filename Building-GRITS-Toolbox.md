@@ -52,7 +52,7 @@ win32.win32.x86_64
      +---GRITS.ini
 ```
 
-### MacOS Bundle JRE
+## MacOS Bundle JRE
 
 In order to generate a release of GRITS with a bundled JRE so that the users do not have to install certain java version on their computer, we need to use GRITS.jre.product file in "org.grits.toolbox" plugin.
 
