@@ -5,7 +5,7 @@
 * About dialog – displays the GRITS publication for citation
 * GRITS built-in databases are updated with Glytoucan accession numbers for all the glycan structures and this information is also visible in MS Annotation tables.
 * A new plugin for Glycolipid annotations (GSL/DANGO)
-* Averaging spectra?? (spectra filtering)
+* Averaging spectra (spectra filtering)
 * Added Java 11 support
 
 ## Improvements and Fixes
