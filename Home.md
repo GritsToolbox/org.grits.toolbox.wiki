@@ -4,3 +4,6 @@ This web page contains information about the GRITS Toolbox source code, how to a
 * [Java and Eclipse setup](Java-and-Eclipse-setup)
 * [Source code development](Source-code-development)
 * [Build a new version](Building-GRITS-Toolbox)
+
+## Release notes
+* [1.3.0](Release-notes-1.3.0)
