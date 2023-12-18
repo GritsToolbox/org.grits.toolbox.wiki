@@ -6,4 +6,5 @@ This web page contains information about the GRITS Toolbox source code, how to a
 * [Build a new version](Building-GRITS-Toolbox)
 
 ## Release notes
+* [1.4.0](Release-notes-1.4.0)
 * [1.3.0](Release-notes-1.3.0)
