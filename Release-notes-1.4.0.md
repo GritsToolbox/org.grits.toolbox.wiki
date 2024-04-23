@@ -1,7 +1,7 @@
 ## New Features
 * Added Java 17 support
 * Support “out-of-order” MS2 scans for MS annotation (LC-MS/MS)
-* 8 GB memory version to support larger raw data files as procducessed by LC-MS/MS
+* 8 GB memory version to support larger raw data files as produced by LC-MS/MS
 
 ## Improvements and Fixes
 * Optimization of annotation process and display 
